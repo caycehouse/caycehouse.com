@@ -22,6 +22,6 @@
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "wrangler": "^4.166.0"
+    "wrangler": "^4.169.0"
   }
 }
