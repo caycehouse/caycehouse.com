@@ -9,7 +9,7 @@
       "not_found_handling": "404-page"
     },
     "observability": {
-      "enabled": true
+      "enabled": false
     },
     "build": {
       // `wrangler dev` runs this once on start, then re-runs it whenever a file
